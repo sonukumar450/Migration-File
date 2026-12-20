@@ -1,0 +1,1 @@
+alter table department add column dept_address varchar(225);
